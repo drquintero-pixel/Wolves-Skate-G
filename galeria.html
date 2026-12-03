@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Galería completa de imágenes de Wolves Skate, Guacarí.">
+  <title>Galería de imágenes | Wolves Skate</title>
+  <link rel="stylesheet" href="./styles.css">
+  <style>
+    .image-gallery { padding-block: 70px; }
+    .gallery-intro { margin-bottom: 36px; }
+    .gallery-intro h1 { margin: 0 0 12px; font-size: clamp(2rem, 5vw, 3.5rem); }
+    .gallery-intro p { color: var(--color-muted); }
+    .gallery-categories { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 42px; }
+    .gallery-categories a { padding: 8px 14px; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-primary); }
+    .image-group { margin: 0 0 48px; scroll-margin-top: 100px; }
+    .image-group h2 { margin: 0 0 18px; font-size: 1.4rem; }
+    .image-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; }
+    .image-card { margin: 0; overflow: hidden; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); }
+    .image-card img { width: 100%; height: 230px; object-fit: cover; }
+    .image-card figcaption { padding: 12px 14px; color: var(--color-muted); font-size: .78rem; overflow-wrap: anywhere; }
+    .image-card figcaption strong { display: block; margin-bottom: 3px; color: var(--color-text); }
+    .gallery-back { display: inline-flex; margin-top: 12px; color: var(--color-primary); }
+  </style>
+</head>
+<body>
+  <main class="container image-gallery">
+    <header class="gallery-intro">
+      <p class="eyebrow"><span class="eyebrow-line"></span> Wolves Skate · Guacarí</p>
+      <h1>Todas las imágenes</h1>
+      <p>Recursos visuales del repositorio, organizados por tipo. Selecciona una categoría para explorarla.</p>
+      <nav class="gallery-categories" aria-label="Categorías de imágenes">
+        <a href="#equipo">Equipo y pista</a>
+        <a href="#patinaje">Patinaje</a>
+        <a href="#identidad">Identidad del club</a>
+      </nav>
+    </header>
+
+    <section class="image-group" id="equipo" aria-labelledby="equipo-title">
+      <h2 id="equipo-title">Equipo y pista</h2>
+      <div class="image-grid">
+        <figure class="image-card"><img src="./WhatsApp%20Image%202026-10-21%20at%202.00.42%20PM.jpeg" alt="Imagen del equipo Wolves Skate" loading="lazy"><figcaption><strong>Entrenamiento del equipo</strong>WhatsApp Image 2026-10-21 at 2.00.42 PM.jpeg</figcaption></figure>
+        <figure class="image-card"><img src="./a1.jpeg" alt="Fotografía del club" loading="lazy"><figcaption><strong>Fotografía del club</strong>a1.jpeg</figcaption></figure>
+        <figure class="image-card"><img src="./i1.jpeg" alt="Imagen de Wolves Skate" loading="lazy"><figcaption><strong>Foto del equipo 1</strong>i1.jpeg</figcaption></figure>
+        <figure class="image-card"><img src="./i2.jpeg" alt="Imagen de Wolves Skate" loading="lazy"><figcaption><strong>Foto del equipo 2</strong>i2.jpeg</figcaption></figure>
+        <figure class="image-card"><img src="./i3.jpeg" alt="Imagen de Wolves Skate" loading="lazy"><figcaption><strong>Foto del equipo 3</strong>i3.jpeg</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="image-group" id="patinaje" aria-labelledby="patinaje-title">
+      <h2 id="patinaje-title">Patinaje y referencias</h2>
+      <div class="image-grid">
+        <figure class="image-card"><img src="./descarga.jpeg" alt="Imagen relacionada con patinaje" loading="lazy"><figcaption><strong>Patinaje · recurso 1</strong>descarga.jpeg</figcaption></figure>
+        <figure class="image-card"><img src="./descarga%20(1).jpeg" alt="Imagen relacionada con patinaje" loading="lazy"><figcaption><strong>Patinaje · recurso 2</strong>descarga (1).jpeg</figcaption></figure>
+        <figure class="image-card"><img src="./images.jpeg" alt="Imagen relacionada con patinaje" loading="lazy"><figcaption><strong>Patinaje · recurso 3</strong>images.jpeg</figcaption></figure>
+        <figure class="image-card"><img src="./images%20(1).jpeg" alt="Imagen relacionada con patinaje" loading="lazy"><figcaption><strong>Patinaje · recurso 4</strong>images (1).jpeg</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="image-group" id="identidad" aria-labelledby="identidad-title">
+      <h2 id="identidad-title">Identidad del club</h2>
+      <div class="image-grid">
+        <figure class="image-card"><img src="./WhatsApp%20Image%202026-10-22%20at%208.30.31%20AM.jpeg" alt="Imagen de identidad de Wolves Skate" loading="lazy"><figcaption><strong>Identidad Wolves Skate</strong>WhatsApp Image 2026-10-22 at 8.30.31 AM.jpeg</figcaption></figure>
+        <figure class="image-card"><img src="./logo.jpeg" alt="Imagen de marca Wolves Skate" loading="lazy"><figcaption><strong>Logo · archivo original</strong>logo.jpeg</figcaption></figure>
+        <figure class="image-card"><img src="./logo%20(2).jpeg" alt="Imagen de marca Wolves Skate" loading="lazy"><figcaption><strong>Logo · copia numerada</strong>logo (2).jpeg</figcaption></figure>
+      </div>
+    </section>
+    <a class="gallery-back" href="./index.html">← Volver a Wolves Skate</a>
+  </main>
+</body>
+</html>
